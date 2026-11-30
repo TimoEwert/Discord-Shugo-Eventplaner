@@ -1,7 +1,7 @@
 {
   "name": "shugo-eventplaner",
   "version": "2.0.0",
-  "description": "Shugo-Eventplaner - Event-Bot mit DM-Wizard und Gruppensuche",
+  "description": "Shugo-Eventplaner - Event-Bot mit DM-Wizard, PostgreSQL, Gruppe & Raid",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
